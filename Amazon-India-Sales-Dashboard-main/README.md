@@ -1,6 +1,6 @@
 # Amazon India Sales Dashboard
 
-**Student:** Shivam Mali  
+**Student:** Varad Dhumale 
 **Project:** Amazon India Sales Dashboard  
 **Tool Used:** Microsoft Excel
 
